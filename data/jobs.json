@@ -1596,86 +1596,6 @@
     }
   },
   {
-    "id": "stripe-8405746",
-    "company": "Stripe",
-    "title": "Payments Performance Strategist",
-    "locations": [
-      "Dublin",
-      "Ireland Locations"
-    ],
-    "url": "https://stripe.com/jobs/search?gh_jid=8405746",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8405746",
-    "description": "Who we are \n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nThe Global Payments Performance Team identifies payment optimisation opportunities for Stripe’s merchants. The Global Payments Performance team serves a critical role both in demonstrating thought leadership on challenging payment topics, and also partnering with our high-potential merchants to set them up for long term success. We want a partnership with Stripe to be a competitive advantage for our customers, large and small, by providing them with best-in-class technology in concert with insightful and specific advice on how to harness this technology to achieve their business goals.\n\nWhat you’ll do\n\nThe Payments Performance EMEA team will be responsible for leading data-driven discussions with existing and prospective merchants on optimisation strategies across a variety of areas including, card network costs, acceptance, fraud, and cross-border flows to start. You will be instrumental in building our optimisation narratives/tools and delivering on our merchant engagement model. You will also collaborate with Sales, deploying your knowledge to differentiate Stripe to win deals, and partner with our Customer Success organization to ensure that merchants are successful working with Stripe.\n\nResponsibilities\n\n• Lead discussions with existing and prospective merchants, and provide the Sales team with tools and training to lead discussions with merchants and prospects.\n\n• Serve as both an internal and merchant-facing expert on payment optimisation strategies.\n\n• Gather and build on Stripe’s wide-ranging payments expertise to create optimisation narratives/tools supported by rigorous analysis.\n\n• Use existing tools to deploy sophisticated optimisation playbooks and analyses across Stripe’s customer portfolio.\n\n• Synthesise and relay customer feedback and our findings to inform Stripe’s product roadmap.\n\n• Provide feedback on our tools and playbooks to help continuously improve our self serve offerings\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n• 7+ years in payments or operations at a leading technology company, or consultancy in the payments industry. \n\n• Understanding of e-commerce payments, cards based payments processing and optimisation strategies\n\n• A proven ability to build collaborative working relationships with cross-functional teams.\n\n• The ability to deal effectively with ambiguity and thrive in an unstructured, fast-moving environment.\n\n• A proven ability to be a self-starter capable of driving business results without significant supervision.\n\n• Experience presenting directly to merchants and serving as a subject matter expert providing both internal and customer-facing advisory in the payments domain.\n\n• Develop optimization playbooks and stay updated on industry best practices and Stripe innovations\n\n• A track record of delivering measurable improvements in payment acceptance, conversion, fraud outcomes or payment costs across a portfolio of underlying merchants or sellers.\n\n• Excellent verbal and written communication skills.\n\n• Strong data processing, organizational and analytical skills.\n\nPreferred qualifications\n\n• Experience with SQL, dashboard building, modeling, or reporting\n\n• Understanding of card network rules and regulations, local payment methods, and the regulatory environment (PSD2/PSD3)\n\n• Experience presenting to senior business leaders\n\n• Experience working with SaaS Platform or marketplace business models is a plus\n\n• Familiarity with Stripe Connect or comparable platform-payments solutions, including connected-account models, payment flows, and the allocation of fees and risk responsibilities.\n\n• Written and spoken French or German who be an advantage",
-    "posted": "2026-11-27T08:02:50-05:00",
-    "workplace": null,
-    "salary_text": null,
-    "first_seen": "2026-11-24T15:02:58.474497+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Dublin",
-      "city_priority": 5,
-      "remote": false,
-      "home": false,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "?",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 0,
-      "strategic_count": 5,
-      "seniority": "mid-senior",
-      "years_required": 7,
-      "cv_match": 0.45,
-      "match_level": 3,
-      "matched": [
-        "revenue",
-        "marketplace",
-        "dashboard",
-        "cross-functional",
-        "conversion",
-        "ai"
-      ],
-      "gaps": [
-        "sql"
-      ],
-      "salary": null,
-      "duties": [
-        "Lead discussions with existing and prospective merchants, and provide the Sales team with tools and training to lead discussions with merchants and prospects.",
-        "Serve as both an internal and merchant-facing expert on payment optimisation strategies.",
-        "Gather and build on Stripe’s wide-ranging payments expertise to create optimisation narratives/tools supported by rigorous analysis."
-      ],
-      "tags": [
-        {
-          "color": "yellow",
-          "label": "Sponsorship unclear"
-        },
-        {
-          "color": "yellow",
-          "label": "German a plus"
-        },
-        {
-          "color": "yellow",
-          "label": "French a plus"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "Marketplace"
-        }
-      ],
-      "company_tier": "top",
-      "company_pay": "top",
-      "company_sponsor": "known",
-      "filtered": null
-    }
-  },
-  {
     "id": "stripe-8405752",
     "company": "Stripe",
     "title": "Payments Performance Strategist",
@@ -1751,6 +1671,86 @@
         {
           "color": "green",
           "label": "AI-focused"
+        }
+      ],
+      "company_tier": "top",
+      "company_pay": "top",
+      "company_sponsor": "known",
+      "filtered": null
+    }
+  },
+  {
+    "id": "stripe-8405746",
+    "company": "Stripe",
+    "title": "Payments Performance Strategist",
+    "locations": [
+      "Dublin",
+      "Ireland Locations"
+    ],
+    "url": "https://stripe.com/jobs/search?gh_jid=8405746",
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8405746",
+    "description": "Who we are \n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\nAbout the team\n\nThe Global Payments Performance Team identifies payment optimisation opportunities for Stripe’s merchants. The Global Payments Performance team serves a critical role both in demonstrating thought leadership on challenging payment topics, and also partnering with our high-potential merchants to set them up for long term success. We want a partnership with Stripe to be a competitive advantage for our customers, large and small, by providing them with best-in-class technology in concert with insightful and specific advice on how to harness this technology to achieve their business goals.\n\nWhat you’ll do\n\nThe Payments Performance EMEA team will be responsible for leading data-driven discussions with existing and prospective merchants on optimisation strategies across a variety of areas including, card network costs, acceptance, fraud, and cross-border flows to start. You will be instrumental in building our optimisation narratives/tools and delivering on our merchant engagement model. You will also collaborate with Sales, deploying your knowledge to differentiate Stripe to win deals, and partner with our Customer Success organization to ensure that merchants are successful working with Stripe.\n\nResponsibilities\n\n• Lead discussions with existing and prospective merchants, and provide the Sales team with tools and training to lead discussions with merchants and prospects.\n\n• Serve as both an internal and merchant-facing expert on payment optimisation strategies.\n\n• Gather and build on Stripe’s wide-ranging payments expertise to create optimisation narratives/tools supported by rigorous analysis.\n\n• Use existing tools to deploy sophisticated optimisation playbooks and analyses across Stripe’s customer portfolio.\n\n• Synthesise and relay customer feedback and our findings to inform Stripe’s product roadmap.\n\n• Provide feedback on our tools and playbooks to help continuously improve our self serve offerings\n\nWho you are\n\nWe're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\nMinimum requirements\n\n• 7+ years in payments or operations at a leading technology company, or consultancy in the payments industry. \n\n• Understanding of e-commerce payments, cards based payments processing and optimisation strategies\n\n• A proven ability to build collaborative working relationships with cross-functional teams.\n\n• The ability to deal effectively with ambiguity and thrive in an unstructured, fast-moving environment.\n\n• A proven ability to be a self-starter capable of driving business results without significant supervision.\n\n• Experience presenting directly to merchants and serving as a subject matter expert providing both internal and customer-facing advisory in the payments domain.\n\n• Develop optimization playbooks and stay updated on industry best practices and Stripe innovations\n\n• A track record of delivering measurable improvements in payment acceptance, conversion, fraud outcomes or payment costs across a portfolio of underlying merchants or sellers.\n\n• Excellent verbal and written communication skills.\n\n• Strong data processing, organizational and analytical skills.\n\nPreferred qualifications\n\n• Experience with SQL, dashboard building, modeling, or reporting\n\n• Understanding of card network rules and regulations, local payment methods, and the regulatory environment (PSD2/PSD3)\n\n• Experience presenting to senior business leaders\n\n• Experience working with SaaS Platform or marketplace business models is a plus\n\n• Familiarity with Stripe Connect or comparable platform-payments solutions, including connected-account models, payment flows, and the allocation of fees and risk responsibilities.\n\n• Written and spoken French or German who be an advantage",
+    "posted": "2026-11-27T08:02:50-05:00",
+    "workplace": null,
+    "salary_text": null,
+    "first_seen": "2026-11-24T15:02:58.474497+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Dublin",
+      "city_priority": 5,
+      "remote": false,
+      "home": false,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "?",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 0,
+      "strategic_count": 5,
+      "seniority": "mid-senior",
+      "years_required": 7,
+      "cv_match": 0.45,
+      "match_level": 3,
+      "matched": [
+        "revenue",
+        "marketplace",
+        "dashboard",
+        "cross-functional",
+        "conversion",
+        "ai"
+      ],
+      "gaps": [
+        "sql"
+      ],
+      "salary": null,
+      "duties": [
+        "Lead discussions with existing and prospective merchants, and provide the Sales team with tools and training to lead discussions with merchants and prospects.",
+        "Serve as both an internal and merchant-facing expert on payment optimisation strategies.",
+        "Gather and build on Stripe’s wide-ranging payments expertise to create optimisation narratives/tools supported by rigorous analysis."
+      ],
+      "tags": [
+        {
+          "color": "yellow",
+          "label": "Sponsorship unclear"
+        },
+        {
+          "color": "yellow",
+          "label": "German a plus"
+        },
+        {
+          "color": "yellow",
+          "label": "French a plus"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "Marketplace"
         }
       ],
       "company_tier": "top",
@@ -2253,15 +2253,15 @@
     }
   },
   {
-    "id": "stripe-8264005",
+    "id": "stripe-8273741",
     "company": "Stripe",
     "title": "Senior Staff Product Manager, Risk",
     "locations": [
-      "Dublin",
+      "London",
       "Ireland Locations"
     ],
-    "url": "https://stripe.com/jobs/search?gh_jid=8264005",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8264005",
+    "url": "https://stripe.com/jobs/search?gh_jid=8273741",
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8273741",
     "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and create new business models. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing some of the most important work of your career. You can read more about the business we’re building and what we’re looking forward to in our annual letter.\n\nAbout the team\n\nThe Risk team builds trust, an essential ingredient for Stripe’s mission to increase the GDP of the internet. We make it possible for millions of businesses to access and use Stripe’s financial infrastructure while protecting our users, financial partners, and the broader ecosystem from harm.\n\nRisk sits at the center of our users’ and Stripe’s ability to grow safely. We help legitimate businesses access Stripe’s financial services, provide credit to creditworthy businesses, and increasingly help users manage their own risk. We also prevent fraud and financial crime, manage Stripe’s credit exposure, meet our obligations to regulators and financial partners, and enable Stripe’s product teams to launch and grow products safely. To do this, we set the policies and standards that guide how Stripe manages risk and develop the advanced AI, infrastructure, and product experiences that put them into practice for Stripe and our users.\n\nAt Stripe’s scale—$1.9T in annual payment volume, equivalent to 1.6% of global GDP, across millions of businesses—we face risk problems no other company has encountered. The opportunities and complexities are only growing as AI reshapes what is possible, Stripe expands its product suite, regulators raise their expectations, and we support more businesses in more countries.\n\nWhat you’ll do\n\nAs a Senior Staff Product Manager for Risk, you will lead cross-Risk and cross-Stripe initiatives that fundamentally change how Stripe and our users manage risk. You will identify the most important opportunities that cut across Risk’s infrastructure and products, define solutions to our most ambiguous problems, and drive execution from early technical shaping through delivery and adoption.\n\nYou will operate as a product counterpart to Risk’s senior technical leaders. You will shape infrastructure and product direction across Risk, connect work that would otherwise remain fragmented, and help product teams across Stripe build on Risk’s capabilities. You will remain deeply engaged in the work, helping teams navigate difficult technical and product decisions.\n\nYou will partner closely with Risk leadership to shape the organization’s strategy, vision, and most important investments. As a senior member of Stripe’s product community, you will also coach other PMs, raise the quality of product thinking across Risk, and advance the product management discipline across Stripe.\n\nResponsibilities\n\n• Identify high-leverage problems that cut across teams, turn ambiguity into clear product and technical direction, and establish measurable outcomes.\n\n• Lead major cross-Risk and cross-Stripe initiatives from initial shaping through delivery, adoption, and iteration.\n\n• Lead changes to Risk’s approach to leveraging data and AI to accurately identify and mitigate risk at scale.\n\n• Partner deeply with engineering, data science, and ML leaders to shape architecture, data foundations, models, APIs, and product experiences.\n\n• Help product teams across Stripe build on Risk’s capabilities quickly and effectively, while guiding Risk teams toward coherent, reusable infrastructure and product decisions.\n\n• Partner with Risk leadership to define multi-year strategy, identify the organization’s most important bets, and make clear investment and sequencing decisions.\n\n• Build alignment among teams with different goals and constraints, resolving difficult tradeoffs and driving progress without relying on formal authority.\n\n• Coach and mentor PMs across Risk, helping them strengthen their product judgment, technical depth, strategic thinking, and execution.\n\n• Advance the product management discipline across Stripe by raising the bar for how we define problems, develop strategy, partner with technical teams, and deliver complex cross-organizational work.\n\nWho you are\n\nWe’re looking for an exceptional product leader who combines strong technical judgment with product insight, strategic range, and executional rigor. You identify important problems before they become obvious, bring clarity to deeply ambiguous spaces, and mobilize teams around solutions that work across products, organizations, and time horizons. You are deeply curious and stay at the forefront of advances in AI and technology, finding practical ways to apply them to our most challenging problems.\n\nYou move fluently from defining multi-year strategy to driving the details of execution. You build alignment and lead transformational work across teams without direct management authority. You earn trust through the clarity of your thinking, your focus on users, and your hands-on engagement in the work. You raise the ambition and effectiveness of the teams and PMs around you without needing to manage them.\n\nMinimum requirements\n\n• A track record of identifying and delivering high-impact, transformational product or technical initiatives that span multiple teams and organizations.\n\n• Demonstrated ability to bring clarity to deeply ambiguous problems, set a compelling direction, and drive work through execution and adoption.\n\n• Strong technical judgment across data, machine learning, AI, APIs, platforms, and system architecture.\n\n• Experience partnering deeply with senior engineering, data science, and product leaders to shape both technical direction and product strategy.\n\n• Strong product judgment across foundational infrastructure and user-facing experiences, with a focus on building capabilities that solve real user problems.\n\n• Deep quantitative fluency and the ability to use data and causal reasoning to understand problems, evaluate tradeoffs, and measure outcomes.\n\n• Proven ability to influence senior leaders, build alignment across organizational boundaries, and drive execution without direct management authority.\n\n• Experience mentoring and developing PMs and raising the quality of product thinking and execution across teams.\n\n• Exceptional written and verbal communication, with the ability to articulate compelling strategies, influence technical and executive audiences, and make complex topics clear.\n\n• High agency, intellectual honesty, curiosity, and a low-ego, hands-on working style.\n\nPreferred qualifications\n\n• An engineering and preferably ML-based technical background.\n\n• Experience applying AI and machine learning to complex, high-stakes problems at scale.\n\n• Experience with fraud, credit, payments, financial services, trust and safety, or another domain involving complex decisions and asymmetric consequences.\n\n• Experience working with globally distributed teams",
     "posted": "2026-11-19T12:10:13-05:00",
     "workplace": null,
@@ -2269,12 +2269,12 @@
     "first_seen": "2026-11-01T14:34:47.584164+00:00",
     "is_new": false,
     "f": {
-      "city": "Dublin",
-      "city_priority": 5,
+      "city": "London",
+      "city_priority": 2,
       "remote": false,
       "home": false,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
+      "gross_target_eur": 83500,
+      "gross_min_eur": 71000,
       "sponsorship": "unknown",
       "sponsorship_evidence": null,
       "languages_required": [],
@@ -2323,15 +2323,15 @@
     }
   },
   {
-    "id": "stripe-8273741",
+    "id": "stripe-8264005",
     "company": "Stripe",
     "title": "Senior Staff Product Manager, Risk",
     "locations": [
-      "London",
+      "Dublin",
       "Ireland Locations"
     ],
-    "url": "https://stripe.com/jobs/search?gh_jid=8273741",
-    "apply_url": "https://stripe.com/jobs/search?gh_jid=8273741",
+    "url": "https://stripe.com/jobs/search?gh_jid=8264005",
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=8264005",
     "description": "Who we are\n\nAbout Stripe\n\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and create new business models. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing some of the most important work of your career. You can read more about the business we’re building and what we’re looking forward to in our annual letter.\n\nAbout the team\n\nThe Risk team builds trust, an essential ingredient for Stripe’s mission to increase the GDP of the internet. We make it possible for millions of businesses to access and use Stripe’s financial infrastructure while protecting our users, financial partners, and the broader ecosystem from harm.\n\nRisk sits at the center of our users’ and Stripe’s ability to grow safely. We help legitimate businesses access Stripe’s financial services, provide credit to creditworthy businesses, and increasingly help users manage their own risk. We also prevent fraud and financial crime, manage Stripe’s credit exposure, meet our obligations to regulators and financial partners, and enable Stripe’s product teams to launch and grow products safely. To do this, we set the policies and standards that guide how Stripe manages risk and develop the advanced AI, infrastructure, and product experiences that put them into practice for Stripe and our users.\n\nAt Stripe’s scale—$1.9T in annual payment volume, equivalent to 1.6% of global GDP, across millions of businesses—we face risk problems no other company has encountered. The opportunities and complexities are only growing as AI reshapes what is possible, Stripe expands its product suite, regulators raise their expectations, and we support more businesses in more countries.\n\nWhat you’ll do\n\nAs a Senior Staff Product Manager for Risk, you will lead cross-Risk and cross-Stripe initiatives that fundamentally change how Stripe and our users manage risk. You will identify the most important opportunities that cut across Risk’s infrastructure and products, define solutions to our most ambiguous problems, and drive execution from early technical shaping through delivery and adoption.\n\nYou will operate as a product counterpart to Risk’s senior technical leaders. You will shape infrastructure and product direction across Risk, connect work that would otherwise remain fragmented, and help product teams across Stripe build on Risk’s capabilities. You will remain deeply engaged in the work, helping teams navigate difficult technical and product decisions.\n\nYou will partner closely with Risk leadership to shape the organization’s strategy, vision, and most important investments. As a senior member of Stripe’s product community, you will also coach other PMs, raise the quality of product thinking across Risk, and advance the product management discipline across Stripe.\n\nResponsibilities\n\n• Identify high-leverage problems that cut across teams, turn ambiguity into clear product and technical direction, and establish measurable outcomes.\n\n• Lead major cross-Risk and cross-Stripe initiatives from initial shaping through delivery, adoption, and iteration.\n\n• Lead changes to Risk’s approach to leveraging data and AI to accurately identify and mitigate risk at scale.\n\n• Partner deeply with engineering, data science, and ML leaders to shape architecture, data foundations, models, APIs, and product experiences.\n\n• Help product teams across Stripe build on Risk’s capabilities quickly and effectively, while guiding Risk teams toward coherent, reusable infrastructure and product decisions.\n\n• Partner with Risk leadership to define multi-year strategy, identify the organization’s most important bets, and make clear investment and sequencing decisions.\n\n• Build alignment among teams with different goals and constraints, resolving difficult tradeoffs and driving progress without relying on formal authority.\n\n• Coach and mentor PMs across Risk, helping them strengthen their product judgment, technical depth, strategic thinking, and execution.\n\n• Advance the product management discipline across Stripe by raising the bar for how we define problems, develop strategy, partner with technical teams, and deliver complex cross-organizational work.\n\nWho you are\n\nWe’re looking for an exceptional product leader who combines strong technical judgment with product insight, strategic range, and executional rigor. You identify important problems before they become obvious, bring clarity to deeply ambiguous spaces, and mobilize teams around solutions that work across products, organizations, and time horizons. You are deeply curious and stay at the forefront of advances in AI and technology, finding practical ways to apply them to our most challenging problems.\n\nYou move fluently from defining multi-year strategy to driving the details of execution. You build alignment and lead transformational work across teams without direct management authority. You earn trust through the clarity of your thinking, your focus on users, and your hands-on engagement in the work. You raise the ambition and effectiveness of the teams and PMs around you without needing to manage them.\n\nMinimum requirements\n\n• A track record of identifying and delivering high-impact, transformational product or technical initiatives that span multiple teams and organizations.\n\n• Demonstrated ability to bring clarity to deeply ambiguous problems, set a compelling direction, and drive work through execution and adoption.\n\n• Strong technical judgment across data, machine learning, AI, APIs, platforms, and system architecture.\n\n• Experience partnering deeply with senior engineering, data science, and product leaders to shape both technical direction and product strategy.\n\n• Strong product judgment across foundational infrastructure and user-facing experiences, with a focus on building capabilities that solve real user problems.\n\n• Deep quantitative fluency and the ability to use data and causal reasoning to understand problems, evaluate tradeoffs, and measure outcomes.\n\n• Proven ability to influence senior leaders, build alignment across organizational boundaries, and drive execution without direct management authority.\n\n• Experience mentoring and developing PMs and raising the quality of product thinking and execution across teams.\n\n• Exceptional written and verbal communication, with the ability to articulate compelling strategies, influence technical and executive audiences, and make complex topics clear.\n\n• High agency, intellectual honesty, curiosity, and a low-ego, hands-on working style.\n\nPreferred qualifications\n\n• An engineering and preferably ML-based technical background.\n\n• Experience applying AI and machine learning to complex, high-stakes problems at scale.\n\n• Experience with fraud, credit, payments, financial services, trust and safety, or another domain involving complex decisions and asymmetric consequences.\n\n• Experience working with globally distributed teams",
     "posted": "2026-11-19T12:10:13-05:00",
     "workplace": null,
@@ -2339,12 +2339,12 @@
     "first_seen": "2026-11-01T14:34:47.584164+00:00",
     "is_new": false,
     "f": {
-      "city": "London",
-      "city_priority": 2,
+      "city": "Dublin",
+      "city_priority": 5,
       "remote": false,
       "home": false,
-      "gross_target_eur": 83500,
-      "gross_min_eur": 71000,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
       "sponsorship": "unknown",
       "sponsorship_evidence": null,
       "languages_required": [],
@@ -12324,76 +12324,6 @@
     }
   },
   {
-    "id": "tide-8213949003",
-    "company": "Tide",
-    "title": "Senior Country Commercial Manager - France",
-    "locations": [
-      "Paris, France",
-      "Paris"
-    ],
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8213949003",
-    "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8213949003",
-    "description": "ABOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports over 2 million members globally across the UK, Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\n• Tide is available for UK, German and French SMEs\n\n• Over 2 million members globally and rapidly growing\n\n• Over $300 million raised in funding\n\n• 3,000 Tideans globally\n\n• We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nPlease submit your CV in English.\n\nAbout the team \n\nTide is the leading business financial platform founded in the UK, empowering over 1 million small businesses to grow and succeed. Now expanding in France, Tide offers innovative financial tools and services to micro-entrepreneurs, freelancers, independent professionals (professions libérales) and small and medium-sized businesses (TPE/PME). Our mission is to save business owners time and money, enabling them to focus on what they do best - running their business.\n\nYou’ll be joining a dedicated and dynamic team in Paris focused on driving Tide’s market success in France. The Tide France team is in an exciting growth phase, bringing together professionals with deep expertise in fintech, product development and French market dynamics. As part of this expanding team, you’ll have the unique opportunity to shape Tide’s presence in France, working collaboratively to deliver innovative solutions for French small business owners. This is your chance to play a pivotal role in establishing the foundation for our long-term success in this key market.\n\nAbout the role \n\nWe are seeking an exceptional Senior Country Commercial Manager, based in Paris, to drive the growth of Tide’s business accounts and payment solutions in France. In this pivotal role, you will lead product growth initiatives, leveraging analytics, customer insights, and market trends to position Tide as a leading financial partner for small businesses in France.\n\nAs the Senior Country Commercial Manager, you will have accountability for French revenues, working closely with our Product, Engineering, and Marketing teams. Reporting directly to the Country Managing Director France, your expertise in the French market, SME customer behaviour and regulatory landscape (ACPR, PSD2, the e-invoicing reform) will be instrumental in shaping Tide’s offering and driving strategic growth.\n\nSome of the things you’ll be doing:\n\n• Revenue Ownership: Take ownership for driving revenue growth across product lines in France. Develop and execute strategies to meet revenue targets, working closely with cross-functional teams to ensure alignment between product offerings, pricing, and go-to-market initiatives.\n\n• Local Market Expertise: Collaborate with the product research teams to conduct French market research to uncover customer needs, analyse a competitive landscape of neobanks and traditional banks, and identify market opportunities, such as the e-invoicing mandate (facturation électronique) rolling out from September 2026. Translate these insights into actionable strategies to enhance Tide’s product offerings.\n\n• Product Localization and Development: Collaborate with global product managers to design and launch products tailored to the French market, reflecting local payment habits, invoicing and accounting workflows. Lead initiatives to ensure local relevance and compliance with French and EU requirements, while maintaining alignment with Tide’s global vision.\n\n• Marketing and Sales Strategy: Work with regional marketing teams to develop and refine marketing and sales strategies for marketing the products in the French market, including partnerships with key SME channels such as accountants (experts-comptables) and the entrepreneur ecosystem (Bpifrance, CCI, incubators). Monitor performance metrics and adapt plans to ensure we meet and exceed growth targets.\n\n• Content and Collateral Creation: Support creation of high-quality marketing and customer-facing materials in French, ensuring they comply with French regulations (including ACPR rules on commercial practices) and resonate with local audiences.\n\n• Operational Readiness and Go-Live Support: Partner with the Operations team to ensure seamless product launches, from final QA testing to internal training and ongoing support for new features.\n\n• Cross-Functional Collaboration: Act as the central point of contact between Tide’s global teams and the Paris team, driving alignment and ensuring projects are delivered efficiently.\n\nWhat we are looking for \n\n• You have 7+ years' relevant experience ideally within the SME, SaaS, or fintech industries in France. Experience with banking or payment solutions for French SMEs is highly desirable.\n\n• You are fluent in French (native or near-native) and professional English, as you’ll work daily with French customers and partners and with Tide’s global teams.\n\n• You know the French SME ecosystem well (micro-entrepreneurs, TPE/PME, accountants, banking and payment players) and its regulatory environment.\n\n• You excel at developing and executing commercial strategies that deliver measurable business impact. You’re not afraid to roll up your sleeves and remove blockers.\n\n• You have very strong project management skills and can foster collaboration with teams outside of your direct control by building strong relationships.\n\n• You’re well versed in product analytics, and can use data to drive decisions within product marketing campaigns and follow it up with actions to constantly improve on product acquisition and engagement goals.\n\n• You’ve worked across multiple markets, navigating the complexities of global product development with a keen understanding of localization requirements.\n\n• You’re comfortable working in a fast-moving company where priorities can change and processes may need to be created from scratch.\n\n• You’re a self-starter who doesn’t wait for instruction, and who works backwards from targets to ensure effective execution.\n\nWhat you’ll get in return: \n\n• 25 days of paid leave per year (congés payés)\n\n• Additional 3 days of paid leave for volunteering or L&D\n\n• We invest in your development with a professional L&D budget\n\n• Complementary health insurance (mutuelle) and disability and life cover (prévoyance)\n\n• Statutory pension contributions (basic and Agirc-Arrco complementary pension)\n\n• 50% reimbursement of your public transport pass (e.g. Navigo)\n\n• Extended Parental Leave\n\n• Mental health support through Plumm\n\n• A one-off home office budget\n\n• Work and travel globally - up to 90 days per country outside of your home country\n\n• Team socials \n\n• Sabbatical Leave \n\nTidean Ways of Working\n\nAt Tide, we champion a flexible workplace model that supports both in-person and remote work to cater to the specific needs of our different teams. \n\nWhile remote work is supported, we believe in the power of face-to-face interactions to foster team spirit and collaboration. Our offices, including our Paris office, are designed as hubs for innovation and team-building, where we encourage regular in-person gatherings to foster a strong sense of community. \n\nTIDE IS A PLACE FOR EVERYONE\n\nAt Tide, we believe that we can only succeed if we let our differences enrich our culture. Our Tideans come from a variety of backgrounds and experience levels. We consider everyone irrespective of their ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, veteran, neurodiversity or differently-abled status. We celebrate diversity in our workforce as a cornerstone of our success. Our commitment to a broad spectrum of ideas and backgrounds is what enables us to build products that resonate with our members’ diverse needs and lives. \n\nWe are One Team and foster a transparent and inclusive environment, where everyone’s voice is heard.\n\nAt Tide, we thrive on diversity, embracing various backgrounds and experiences. We welcome all individuals regardless of ethnicity, religion, sexual orientation, gender identity, or disability. Our inclusive culture is key to our success, helping us build products that meet our members' diverse needs. We are One Team, committed to transparency and ensuring everyone’s voice is heard.\n\nDisclaimer\n\nIt has come to our attention that individuals or agencies are falsely claiming to represent Tide and are reaching out to candidates regarding job opportunities. Please be aware that:\n\n• Tide does not charge any fees at any stage of the recruitment process.\n\n• All official Tide job opportunities are listed exclusively on our Careers Page and applications should be submitted through this channel.\n\n• Communication from Tide will only come from an official @tide.co email address.\n\n• Tide does not work with agencies or recruiters without prior formal engagement, and we do not authorize third parties to make job offers on our behalf.\n\nIf you are contacted by anyone misrepresenting Tide or requesting payment, please treat it as fraudulent and report it to us immediately at talent@tide.co\nYour safety and trust are important to us, and we are committed to ensuring a fair and transparent recruitment process.\n\nTide leverages AI to enhance our hiring experience. You can read more about how we use AI in our recruitment process in our AI Policy.\n\nYour personal data will be processed by Tide for recruitment purposes and in accordance with Tide's Recruitment Privacy Notice.",
-    "posted": "2026-11-26T04:49:20-05:00",
-    "workplace": null,
-    "salary_text": null,
-    "first_seen": "2026-11-24T15:02:58.474497+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Paris",
-      "city_priority": 8,
-      "remote": false,
-      "home": false,
-      "gross_target_eur": 58000,
-      "gross_min_eur": 49000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "?",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 5,
-      "strategic_count": 25,
-      "seniority": "mid-senior",
-      "years_required": 7,
-      "cv_match": 0.97,
-      "match_level": 5,
-      "matched": [
-        "revenue",
-        "growth",
-        "go-to-market",
-        "product launch",
-        "pricing",
-        "customer insight"
-      ],
-      "gaps": [],
-      "salary": null,
-      "duties": [
-        "Content and Collateral Creation: Support creation of high-quality marketing and customer-facing materials in French, ensuring they comply with French regulations (including ACPR rules on commercial practices) and resonate with local audiences.",
-        "Operational Readiness and Go-Live Support: Partner with the Operations team to ensure seamless product launches, from final QA testing to internal training and ongoing support for new features.",
-        "Cross-Functional Collaboration: Act as the central point of contact between Tide’s global teams and the Paris team, driving alignment and ensuring projects are delivered efficiently."
-      ],
-      "tags": [
-        {
-          "color": "yellow",
-          "label": "Sponsorship unclear"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "mid",
-      "company_sponsor": "sometimes",
-      "filtered": null
-    }
-  },
-  {
     "id": "mirakl-6253970004",
     "company": "Mirakl",
     "title": "Digital Marketing Manager, Paris - (9months fixed term contract)",
@@ -12549,6 +12479,76 @@
         {
           "color": "green",
           "label": "Marketplace"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "mid",
+      "company_sponsor": "sometimes",
+      "filtered": null
+    }
+  },
+  {
+    "id": "tide-8213949003",
+    "company": "Tide",
+    "title": "Senior Country Commercial Manager - France",
+    "locations": [
+      "Paris, France",
+      "Paris"
+    ],
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8213949003",
+    "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8213949003",
+    "description": "ABOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports over 2 million members globally across the UK, Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\n• Tide is available for UK, German and French SMEs\n\n• Over 2 million members globally and rapidly growing\n\n• Over $300 million raised in funding\n\n• 3,000 Tideans globally\n\n• We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nPlease submit your CV in English.\n\nAbout the team \n\nTide is the leading business financial platform founded in the UK, empowering over 1 million small businesses to grow and succeed. Now expanding in France, Tide offers innovative financial tools and services to micro-entrepreneurs, freelancers, independent professionals (professions libérales) and small and medium-sized businesses (TPE/PME). Our mission is to save business owners time and money, enabling them to focus on what they do best - running their business.\n\nYou’ll be joining a dedicated and dynamic team in Paris focused on driving Tide’s market success in France. The Tide France team is in an exciting growth phase, bringing together professionals with deep expertise in fintech, product development and French market dynamics. As part of this expanding team, you’ll have the unique opportunity to shape Tide’s presence in France, working collaboratively to deliver innovative solutions for French small business owners. This is your chance to play a pivotal role in establishing the foundation for our long-term success in this key market.\n\nAbout the role \n\nWe are seeking an exceptional Senior Country Commercial Manager, based in Paris, to drive the growth of Tide’s business accounts and payment solutions in France. In this pivotal role, you will lead product growth initiatives, leveraging analytics, customer insights, and market trends to position Tide as a leading financial partner for small businesses in France.\n\nAs the Senior Country Commercial Manager, you will have accountability for French revenues, working closely with our Product, Engineering, and Marketing teams. Reporting directly to the Country Managing Director France, your expertise in the French market, SME customer behaviour and regulatory landscape (ACPR, PSD2, the e-invoicing reform) will be instrumental in shaping Tide’s offering and driving strategic growth.\n\nSome of the things you’ll be doing:\n\n• Revenue Ownership: Take ownership for driving revenue growth across product lines in France. Develop and execute strategies to meet revenue targets, working closely with cross-functional teams to ensure alignment between product offerings, pricing, and go-to-market initiatives.\n\n• Local Market Expertise: Collaborate with the product research teams to conduct French market research to uncover customer needs, analyse a competitive landscape of neobanks and traditional banks, and identify market opportunities, such as the e-invoicing mandate (facturation électronique) rolling out from September 2026. Translate these insights into actionable strategies to enhance Tide’s product offerings.\n\n• Product Localization and Development: Collaborate with global product managers to design and launch products tailored to the French market, reflecting local payment habits, invoicing and accounting workflows. Lead initiatives to ensure local relevance and compliance with French and EU requirements, while maintaining alignment with Tide’s global vision.\n\n• Marketing and Sales Strategy: Work with regional marketing teams to develop and refine marketing and sales strategies for marketing the products in the French market, including partnerships with key SME channels such as accountants (experts-comptables) and the entrepreneur ecosystem (Bpifrance, CCI, incubators). Monitor performance metrics and adapt plans to ensure we meet and exceed growth targets.\n\n• Content and Collateral Creation: Support creation of high-quality marketing and customer-facing materials in French, ensuring they comply with French regulations (including ACPR rules on commercial practices) and resonate with local audiences.\n\n• Operational Readiness and Go-Live Support: Partner with the Operations team to ensure seamless product launches, from final QA testing to internal training and ongoing support for new features.\n\n• Cross-Functional Collaboration: Act as the central point of contact between Tide’s global teams and the Paris team, driving alignment and ensuring projects are delivered efficiently.\n\nWhat we are looking for \n\n• You have 7+ years' relevant experience ideally within the SME, SaaS, or fintech industries in France. Experience with banking or payment solutions for French SMEs is highly desirable.\n\n• You are fluent in French (native or near-native) and professional English, as you’ll work daily with French customers and partners and with Tide’s global teams.\n\n• You know the French SME ecosystem well (micro-entrepreneurs, TPE/PME, accountants, banking and payment players) and its regulatory environment.\n\n• You excel at developing and executing commercial strategies that deliver measurable business impact. You’re not afraid to roll up your sleeves and remove blockers.\n\n• You have very strong project management skills and can foster collaboration with teams outside of your direct control by building strong relationships.\n\n• You’re well versed in product analytics, and can use data to drive decisions within product marketing campaigns and follow it up with actions to constantly improve on product acquisition and engagement goals.\n\n• You’ve worked across multiple markets, navigating the complexities of global product development with a keen understanding of localization requirements.\n\n• You’re comfortable working in a fast-moving company where priorities can change and processes may need to be created from scratch.\n\n• You’re a self-starter who doesn’t wait for instruction, and who works backwards from targets to ensure effective execution.\n\nWhat you’ll get in return: \n\n• 25 days of paid leave per year (congés payés)\n\n• Additional 3 days of paid leave for volunteering or L&D\n\n• We invest in your development with a professional L&D budget\n\n• Complementary health insurance (mutuelle) and disability and life cover (prévoyance)\n\n• Statutory pension contributions (basic and Agirc-Arrco complementary pension)\n\n• 50% reimbursement of your public transport pass (e.g. Navigo)\n\n• Extended Parental Leave\n\n• Mental health support through Plumm\n\n• A one-off home office budget\n\n• Work and travel globally - up to 90 days per country outside of your home country\n\n• Team socials \n\n• Sabbatical Leave \n\nTidean Ways of Working\n\nAt Tide, we champion a flexible workplace model that supports both in-person and remote work to cater to the specific needs of our different teams. \n\nWhile remote work is supported, we believe in the power of face-to-face interactions to foster team spirit and collaboration. Our offices, including our Paris office, are designed as hubs for innovation and team-building, where we encourage regular in-person gatherings to foster a strong sense of community. \n\nTIDE IS A PLACE FOR EVERYONE\n\nAt Tide, we believe that we can only succeed if we let our differences enrich our culture. Our Tideans come from a variety of backgrounds and experience levels. We consider everyone irrespective of their ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, veteran, neurodiversity or differently-abled status. We celebrate diversity in our workforce as a cornerstone of our success. Our commitment to a broad spectrum of ideas and backgrounds is what enables us to build products that resonate with our members’ diverse needs and lives. \n\nWe are One Team and foster a transparent and inclusive environment, where everyone’s voice is heard.\n\nAt Tide, we thrive on diversity, embracing various backgrounds and experiences. We welcome all individuals regardless of ethnicity, religion, sexual orientation, gender identity, or disability. Our inclusive culture is key to our success, helping us build products that meet our members' diverse needs. We are One Team, committed to transparency and ensuring everyone’s voice is heard.\n\nDisclaimer\n\nIt has come to our attention that individuals or agencies are falsely claiming to represent Tide and are reaching out to candidates regarding job opportunities. Please be aware that:\n\n• Tide does not charge any fees at any stage of the recruitment process.\n\n• All official Tide job opportunities are listed exclusively on our Careers Page and applications should be submitted through this channel.\n\n• Communication from Tide will only come from an official @tide.co email address.\n\n• Tide does not work with agencies or recruiters without prior formal engagement, and we do not authorize third parties to make job offers on our behalf.\n\nIf you are contacted by anyone misrepresenting Tide or requesting payment, please treat it as fraudulent and report it to us immediately at talent@tide.co\nYour safety and trust are important to us, and we are committed to ensuring a fair and transparent recruitment process.\n\nTide leverages AI to enhance our hiring experience. You can read more about how we use AI in our recruitment process in our AI Policy.\n\nYour personal data will be processed by Tide for recruitment purposes and in accordance with Tide's Recruitment Privacy Notice.",
+    "posted": "2026-11-26T04:49:20-05:00",
+    "workplace": null,
+    "salary_text": null,
+    "first_seen": "2026-11-24T15:02:58.474497+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Paris",
+      "city_priority": 8,
+      "remote": false,
+      "home": false,
+      "gross_target_eur": 58000,
+      "gross_min_eur": 49000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "?",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 5,
+      "strategic_count": 25,
+      "seniority": "mid-senior",
+      "years_required": 7,
+      "cv_match": 0.97,
+      "match_level": 5,
+      "matched": [
+        "revenue",
+        "growth",
+        "go-to-market",
+        "product launch",
+        "pricing",
+        "customer insight"
+      ],
+      "gaps": [],
+      "salary": null,
+      "duties": [
+        "Content and Collateral Creation: Support creation of high-quality marketing and customer-facing materials in French, ensuring they comply with French regulations (including ACPR rules on commercial practices) and resonate with local audiences.",
+        "Operational Readiness and Go-Live Support: Partner with the Operations team to ensure seamless product launches, from final QA testing to internal training and ongoing support for new features.",
+        "Cross-Functional Collaboration: Act as the central point of contact between Tide’s global teams and the Paris team, driving alignment and ensuring projects are delivered efficiently."
+      ],
+      "tags": [
+        {
+          "color": "yellow",
+          "label": "Sponsorship unclear"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
         },
         {
           "color": "green",
@@ -13144,6 +13144,426 @@
     }
   },
   {
+    "id": "codeway-bee0c35d-a3b8-47a8-a1ca-1de0fe245aed",
+    "company": "Codeway",
+    "title": "Associate Growth Manager (Web)",
+    "locations": [
+      "Istanbul",
+      "remote"
+    ],
+    "url": "https://jobs.ashbyhq.com/codeway/bee0c35d-a3b8-47a8-a1ca-1de0fe245aed",
+    "apply_url": "https://jobs.ashbyhq.com/codeway/bee0c35d-a3b8-47a8-a1ca-1de0fe245aed/application",
+    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 1+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
+    "posted": "2026-11-04T07:58:08.594+00:00",
+    "workplace": "Hybrid",
+    "salary_text": null,
+    "first_seen": "2026-11-04T12:21:08.323818+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Istanbul",
+      "city_priority": 6,
+      "remote": false,
+      "home": true,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "Hybrid",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 3,
+      "strategic_count": 18,
+      "seniority": "junior",
+      "years_required": 1,
+      "cv_match": 0.57,
+      "match_level": 3,
+      "matched": [
+        "growth",
+        "pipeline",
+        "performance marketing",
+        "kpi",
+        "dashboard",
+        "conversion"
+      ],
+      "gaps": [
+        "google ads"
+      ],
+      "salary": null,
+      "duties": [
+        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
+        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
+        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
+      ],
+      "tags": [
+        {
+          "color": "green",
+          "label": "Hybrid"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "red",
+          "label": "Junior level"
+        },
+        {
+          "color": "green",
+          "label": "B2C / Consumer"
+        },
+        {
+          "color": "green",
+          "label": "Young & social audience"
+        },
+        {
+          "color": "green",
+          "label": "Work-life balance"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "high",
+      "company_sponsor": "unknown",
+      "filtered": null
+    }
+  },
+  {
+    "id": "codeway-8091c12b-39be-45dc-b3c8-3fabde510db3",
+    "company": "Codeway",
+    "title": "Growth Manager (Mid/Senior)",
+    "locations": [
+      "Istanbul",
+      "remote"
+    ],
+    "url": "https://jobs.ashbyhq.com/codeway/8091c12b-39be-45dc-b3c8-3fabde510db3",
+    "apply_url": "https://jobs.ashbyhq.com/codeway/8091c12b-39be-45dc-b3c8-3fabde510db3/application",
+    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\n\nPOSITION\n\nAt Codeway, we're redefining the performance marketing role. Here, you won't just analyze data and optimize campaigns; you'll also participate in creative discussions, manage global network relationships, and contribute to strategic decisions that shape Codeway’s future vision.\n\nThe ideal candidate is an exceptional all-rounder: good with people, comfortable with data, a self-starter who’s not afraid of failing, capable of generating creative ad ideas, and deeply curious about all aspects of growth.\n\n\n\n\nWHAT YOU'LL DO\n\n - Claim 360 ownership of an app’s marketing & execute end-to-end user acquisition strategies.\n\n - Manage the Creative Pipeline. Develop and test creatives: come up with ideas, propose hypotheses, monitor implementation, and give feedback. \n\n - Manage and optimize user acquisition campaigns across Meta, TikTok, Google and other networks.\n\n - Build meaningful relationships with external partners and agencies, and manage collaborations with ad networks such as Meta London, TikTok Dubai, Apple London, and Google Dublin teams.\n\n - Build and monitor BI dashboards for insights, and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Take additional responsibilities to grow your app. Get creative, think beyond performance marketing, and apply out-of-the-box growth-hacking techniques.\n\n\n\nWHAT YOU'LL BRING\n\n - Experience. You have a minimum of 2 years of experience in performance marketing or a related field, with a solid foundation and a strong desire to further your growth.\n\n - Passion. Passion for mobile marketing, data, creative production.\n\n - Take the wheel. You’re ready to get your hands dirty. You’re hard-working, you refuse to give up until achieving what you want to get. You’re result-driven and always aim for excellence in the work you do.\n\n - Ownership. We want you to be ready to own every aspect of your project. You won’t be a newcomer here; you’ll own your thing.\n\n - Cool vibe. You’re open to constructive criticism and feedback. You’re ready to improve yourself accordingly.\n\n - Excellent communication skills. You’ll wear multiple hats as you work with marketing artists, product managers, external partners, and your peers within the performance team.\n\n - Excellent command of English. You’ll manage a creative pipeline that mainly targets the United States audience, and manage joint partnerships with external networks and agencies.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Udemy Free Pass. An unlimited Udemy subscription.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 3. Case Study: We might send you a task to solve.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n \n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
+    "posted": "2026-11-03T15:07:35.364+00:00",
+    "workplace": "Hybrid",
+    "salary_text": null,
+    "first_seen": "2026-11-03T19:38:53.613303+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Istanbul",
+      "city_priority": 6,
+      "remote": false,
+      "home": true,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "Hybrid",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 3,
+      "strategic_count": 18,
+      "seniority": "mid-senior",
+      "years_required": 2,
+      "cv_match": 0.55,
+      "match_level": 3,
+      "matched": [
+        "growth",
+        "pipeline",
+        "performance marketing",
+        "kpi",
+        "dashboard",
+        "category"
+      ],
+      "gaps": [],
+      "salary": null,
+      "duties": [
+        "Claim 360 ownership of an app’s marketing & execute end-to-end user acquisition strategies.",
+        "Manage the Creative Pipeline. Develop and test creatives: come up with ideas, propose hypotheses, monitor implementation, and give feedback.",
+        "Manage and optimize user acquisition campaigns across Meta, TikTok, Google and other networks."
+      ],
+      "tags": [
+        {
+          "color": "green",
+          "label": "Hybrid"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "B2C / Consumer"
+        },
+        {
+          "color": "green",
+          "label": "Young & social audience"
+        },
+        {
+          "color": "green",
+          "label": "Work-life balance"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "high",
+      "company_sponsor": "unknown",
+      "filtered": null
+    }
+  },
+  {
+    "id": "codeway-bd33431d-a58e-4dea-81fd-3774376166c1",
+    "company": "Codeway",
+    "title": "Growth Manager (Web)",
+    "locations": [
+      "Istanbul",
+      "remote"
+    ],
+    "url": "https://jobs.ashbyhq.com/codeway/bd33431d-a58e-4dea-81fd-3774376166c1",
+    "apply_url": "https://jobs.ashbyhq.com/codeway/bd33431d-a58e-4dea-81fd-3774376166c1/application",
+    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 2+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
+    "posted": "2026-11-04T07:59:31.352+00:00",
+    "workplace": "Hybrid",
+    "salary_text": null,
+    "first_seen": "2026-11-04T12:21:08.323818+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Istanbul",
+      "city_priority": 6,
+      "remote": false,
+      "home": true,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "Hybrid",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 3,
+      "strategic_count": 18,
+      "seniority": "mid-senior",
+      "years_required": 2,
+      "cv_match": 0.57,
+      "match_level": 3,
+      "matched": [
+        "growth",
+        "pipeline",
+        "performance marketing",
+        "kpi",
+        "dashboard",
+        "conversion"
+      ],
+      "gaps": [
+        "google ads"
+      ],
+      "salary": null,
+      "duties": [
+        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
+        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
+        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
+      ],
+      "tags": [
+        {
+          "color": "green",
+          "label": "Hybrid"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "B2C / Consumer"
+        },
+        {
+          "color": "green",
+          "label": "Young & social audience"
+        },
+        {
+          "color": "green",
+          "label": "Work-life balance"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "high",
+      "company_sponsor": "unknown",
+      "filtered": null
+    }
+  },
+  {
+    "id": "codeway-d1c8be35-9491-495f-bac7-a6fc045e7530",
+    "company": "Codeway",
+    "title": "Growth Manager (Google Ads Search)",
+    "locations": [
+      "Istanbul",
+      "remote"
+    ],
+    "url": "https://jobs.ashbyhq.com/codeway/d1c8be35-9491-495f-bac7-a6fc045e7530",
+    "apply_url": "https://jobs.ashbyhq.com/codeway/d1c8be35-9491-495f-bac7-a6fc045e7530/application",
+    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 1+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
+    "posted": "2026-11-04T08:00:35.926+00:00",
+    "workplace": "Hybrid",
+    "salary_text": null,
+    "first_seen": "2026-11-04T12:21:08.323818+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Istanbul",
+      "city_priority": 6,
+      "remote": false,
+      "home": true,
+      "gross_target_eur": 66000,
+      "gross_min_eur": 56000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "Hybrid",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 3,
+      "strategic_count": 18,
+      "seniority": "mid-senior",
+      "years_required": 1,
+      "cv_match": 0.57,
+      "match_level": 3,
+      "matched": [
+        "growth",
+        "pipeline",
+        "performance marketing",
+        "kpi",
+        "dashboard",
+        "conversion"
+      ],
+      "gaps": [
+        "google ads"
+      ],
+      "salary": null,
+      "duties": [
+        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
+        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
+        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
+      ],
+      "tags": [
+        {
+          "color": "green",
+          "label": "Hybrid"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "B2C / Consumer"
+        },
+        {
+          "color": "green",
+          "label": "Young & social audience"
+        },
+        {
+          "color": "green",
+          "label": "Work-life balance"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "high",
+      "company_sponsor": "unknown",
+      "filtered": null
+    }
+  },
+  {
+    "id": "codeway-c36c2429-90c7-48bd-8e69-da263b485bab",
+    "company": "Codeway",
+    "title": "Product Manager",
+    "locations": [
+      "Barcelona",
+      "remote"
+    ],
+    "url": "https://jobs.ashbyhq.com/codeway/c36c2429-90c7-48bd-8e69-da263b485bab",
+    "apply_url": "https://jobs.ashbyhq.com/codeway/c36c2429-90c7-48bd-8e69-da263b485bab/application",
+    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\n\nABOUT THE ROLE\n\n\nMost consumer AI lives on a screen. At Cosmic Jam, it starts with a device. We’re building connected products people use every day, each paired with an AI app and a membership. You’ll own one of those apps end to end. What it does in the first minute. Why people come back every day. What makes it worth paying for. And how we know it’s genuinely helping. You’ll work closely with engineering, design and Codeway’s infrastructure teams. This role is for builders who obsess over the first minute. Who read model outputs as closely as dashboards. Who ship, measure and improve, fast. We’ll share exactly what we’re building once we talk.\n\n\n\nWHAT YOU'LL DO\n\n - Own the app end to end, from the first minute of use to a daily habit.\n\n - Define what the AI does for people, and how its quality is measured and improved.\n\n - Shape how the app and the device work together as one product.\n\n - Connect the product to the tools people already use.\n\n - Build the membership and the premium features that make it worth paying for.\n\n - Track the numbers that prove it works, from daily use to retention and conversion.\n\n - Work closely with engineering, design and AI teams to ship continuously.\n\n - Own privacy and user trust, together with legal.\n\n\n\n\nWHAT YOU'LL BRING\n\n - You’ve shipped or worked on a conversational or agentic consumer product built on language models, and improved it from real usage.\n\n - You’re hands-on with the model layer: you write prompts and evals, read logs and prototype with AI tools.\n\n - You know what turns a first try into a daily habit.\n\n - You’ve shipped and grown a consumer subscription app.\n\n - You write clearly in English and thrive in a small team with little process.\n\n\nNICE TO HAVE\n\n - Experience with voice notes, meeting notes or dictation products.\n\n - Experience with task, reminder or calendar products.\n\n - Experience with wearables or other devices paired with an app.\n\n - Experience building integrations or connectors for AI assistants.\n\n \n\n\nWHAT WE OFFER\n\n - Competitive Compensation. Because great work deserves great pay.\n\n - Full Private Health Insurance. Unlimited coverage.\n\n - Free Breakfast & Lunch. Every day at Codebrew, our in-office coffee shop, with barista coffee and healthy snacks all day long.\n\n - Meal & Transport Support. Monthly compensation that actually covers a proper lunch and your daily commute.\n\n - A Top-Notch Office. In the iconic Edifici Estel, right in the heart of Barcelona.\n\n - Flexible Schedule. We care about your impact, not about tracking your minutes.\n\n - Top Tech Setup. From a high-end laptop to the software and gadgets that help you thrive.\n\n - Wellbeing & Growth. Gym membership, English & Spanish course support, and a game corner for well-earned breaks.\n\n - Pet Adoption Support. We cover your new pet’s essential vet costs in the first year.\n\n - No Dress Code, Great People. A dynamic, talented, passionate team. Come as you are.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 3. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 4. Case Study: We might send you a task to solve.\n\n 5. Final Interview: A final interview with one of our senior leaders.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.",
+    "posted": "2026-11-19T08:56:33.844+00:00",
+    "workplace": "Hybrid",
+    "salary_text": null,
+    "first_seen": "2026-11-19T13:36:44.856090+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Barcelona",
+      "city_priority": 6,
+      "remote": false,
+      "home": false,
+      "gross_target_eur": 44000,
+      "gross_min_eur": 37000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "Hybrid",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 2,
+      "strategic_count": 9,
+      "seniority": "mid-senior",
+      "years_required": null,
+      "cv_match": 0.38,
+      "match_level": 2,
+      "matched": [
+        "growth",
+        "retention",
+        "dashboard",
+        "conversion",
+        "category",
+        "ai"
+      ],
+      "gaps": [],
+      "salary": null,
+      "duties": [
+        "Own the app end to end, from the first minute of use to a daily habit.",
+        "Define what the AI does for people, and how its quality is measured and improved.",
+        "Shape how the app and the device work together as one product."
+      ],
+      "tags": [
+        {
+          "color": "yellow",
+          "label": "Sponsorship unclear"
+        },
+        {
+          "color": "green",
+          "label": "Hybrid"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "B2C / Consumer"
+        },
+        {
+          "color": "green",
+          "label": "Work-life balance"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        }
+      ],
+      "company_tier": "scaleup",
+      "company_pay": "high",
+      "company_sponsor": "unknown",
+      "filtered": null
+    }
+  },
+  {
     "id": "trendyol-db3f0f77-c56e-4e96-acd7-984a0c00cddb",
     "company": "Trendyol",
     "title": "Category Lead - Luxury",
@@ -13638,426 +14058,6 @@
     }
   },
   {
-    "id": "codeway-bee0c35d-a3b8-47a8-a1ca-1de0fe245aed",
-    "company": "Codeway",
-    "title": "Associate Growth Manager (Web)",
-    "locations": [
-      "Istanbul",
-      "remote"
-    ],
-    "url": "https://jobs.ashbyhq.com/codeway/bee0c35d-a3b8-47a8-a1ca-1de0fe245aed",
-    "apply_url": "https://jobs.ashbyhq.com/codeway/bee0c35d-a3b8-47a8-a1ca-1de0fe245aed/application",
-    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 1+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
-    "posted": "2026-11-04T07:58:08.594+00:00",
-    "workplace": "Hybrid",
-    "salary_text": null,
-    "first_seen": "2026-11-04T12:21:08.323818+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Istanbul",
-      "city_priority": 6,
-      "remote": false,
-      "home": true,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "Hybrid",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 3,
-      "strategic_count": 18,
-      "seniority": "junior",
-      "years_required": 1,
-      "cv_match": 0.57,
-      "match_level": 3,
-      "matched": [
-        "growth",
-        "pipeline",
-        "performance marketing",
-        "kpi",
-        "dashboard",
-        "conversion"
-      ],
-      "gaps": [
-        "google ads"
-      ],
-      "salary": null,
-      "duties": [
-        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
-        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
-        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
-      ],
-      "tags": [
-        {
-          "color": "green",
-          "label": "Hybrid"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "red",
-          "label": "Junior level"
-        },
-        {
-          "color": "green",
-          "label": "B2C / Consumer"
-        },
-        {
-          "color": "green",
-          "label": "Young & social audience"
-        },
-        {
-          "color": "green",
-          "label": "Work-life balance"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "high",
-      "company_sponsor": "unknown",
-      "filtered": null
-    }
-  },
-  {
-    "id": "codeway-8091c12b-39be-45dc-b3c8-3fabde510db3",
-    "company": "Codeway",
-    "title": "Growth Manager (Mid/Senior)",
-    "locations": [
-      "Istanbul",
-      "remote"
-    ],
-    "url": "https://jobs.ashbyhq.com/codeway/8091c12b-39be-45dc-b3c8-3fabde510db3",
-    "apply_url": "https://jobs.ashbyhq.com/codeway/8091c12b-39be-45dc-b3c8-3fabde510db3/application",
-    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\n\nPOSITION\n\nAt Codeway, we're redefining the performance marketing role. Here, you won't just analyze data and optimize campaigns; you'll also participate in creative discussions, manage global network relationships, and contribute to strategic decisions that shape Codeway’s future vision.\n\nThe ideal candidate is an exceptional all-rounder: good with people, comfortable with data, a self-starter who’s not afraid of failing, capable of generating creative ad ideas, and deeply curious about all aspects of growth.\n\n\n\n\nWHAT YOU'LL DO\n\n - Claim 360 ownership of an app’s marketing & execute end-to-end user acquisition strategies.\n\n - Manage the Creative Pipeline. Develop and test creatives: come up with ideas, propose hypotheses, monitor implementation, and give feedback. \n\n - Manage and optimize user acquisition campaigns across Meta, TikTok, Google and other networks.\n\n - Build meaningful relationships with external partners and agencies, and manage collaborations with ad networks such as Meta London, TikTok Dubai, Apple London, and Google Dublin teams.\n\n - Build and monitor BI dashboards for insights, and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Take additional responsibilities to grow your app. Get creative, think beyond performance marketing, and apply out-of-the-box growth-hacking techniques.\n\n\n\nWHAT YOU'LL BRING\n\n - Experience. You have a minimum of 2 years of experience in performance marketing or a related field, with a solid foundation and a strong desire to further your growth.\n\n - Passion. Passion for mobile marketing, data, creative production.\n\n - Take the wheel. You’re ready to get your hands dirty. You’re hard-working, you refuse to give up until achieving what you want to get. You’re result-driven and always aim for excellence in the work you do.\n\n - Ownership. We want you to be ready to own every aspect of your project. You won’t be a newcomer here; you’ll own your thing.\n\n - Cool vibe. You’re open to constructive criticism and feedback. You’re ready to improve yourself accordingly.\n\n - Excellent communication skills. You’ll wear multiple hats as you work with marketing artists, product managers, external partners, and your peers within the performance team.\n\n - Excellent command of English. You’ll manage a creative pipeline that mainly targets the United States audience, and manage joint partnerships with external networks and agencies.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Udemy Free Pass. An unlimited Udemy subscription.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 3. Case Study: We might send you a task to solve.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n \n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
-    "posted": "2026-11-03T15:07:35.364+00:00",
-    "workplace": "Hybrid",
-    "salary_text": null,
-    "first_seen": "2026-11-03T19:38:53.613303+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Istanbul",
-      "city_priority": 6,
-      "remote": false,
-      "home": true,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "Hybrid",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 3,
-      "strategic_count": 18,
-      "seniority": "mid-senior",
-      "years_required": 2,
-      "cv_match": 0.55,
-      "match_level": 3,
-      "matched": [
-        "growth",
-        "pipeline",
-        "performance marketing",
-        "kpi",
-        "dashboard",
-        "category"
-      ],
-      "gaps": [],
-      "salary": null,
-      "duties": [
-        "Claim 360 ownership of an app’s marketing & execute end-to-end user acquisition strategies.",
-        "Manage the Creative Pipeline. Develop and test creatives: come up with ideas, propose hypotheses, monitor implementation, and give feedback.",
-        "Manage and optimize user acquisition campaigns across Meta, TikTok, Google and other networks."
-      ],
-      "tags": [
-        {
-          "color": "green",
-          "label": "Hybrid"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "B2C / Consumer"
-        },
-        {
-          "color": "green",
-          "label": "Young & social audience"
-        },
-        {
-          "color": "green",
-          "label": "Work-life balance"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "high",
-      "company_sponsor": "unknown",
-      "filtered": null
-    }
-  },
-  {
-    "id": "codeway-bd33431d-a58e-4dea-81fd-3774376166c1",
-    "company": "Codeway",
-    "title": "Growth Manager (Web)",
-    "locations": [
-      "Istanbul",
-      "remote"
-    ],
-    "url": "https://jobs.ashbyhq.com/codeway/bd33431d-a58e-4dea-81fd-3774376166c1",
-    "apply_url": "https://jobs.ashbyhq.com/codeway/bd33431d-a58e-4dea-81fd-3774376166c1/application",
-    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 2+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
-    "posted": "2026-11-04T07:59:31.352+00:00",
-    "workplace": "Hybrid",
-    "salary_text": null,
-    "first_seen": "2026-11-04T12:21:08.323818+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Istanbul",
-      "city_priority": 6,
-      "remote": false,
-      "home": true,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "Hybrid",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 3,
-      "strategic_count": 18,
-      "seniority": "mid-senior",
-      "years_required": 2,
-      "cv_match": 0.57,
-      "match_level": 3,
-      "matched": [
-        "growth",
-        "pipeline",
-        "performance marketing",
-        "kpi",
-        "dashboard",
-        "conversion"
-      ],
-      "gaps": [
-        "google ads"
-      ],
-      "salary": null,
-      "duties": [
-        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
-        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
-        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
-      ],
-      "tags": [
-        {
-          "color": "green",
-          "label": "Hybrid"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "B2C / Consumer"
-        },
-        {
-          "color": "green",
-          "label": "Young & social audience"
-        },
-        {
-          "color": "green",
-          "label": "Work-life balance"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "high",
-      "company_sponsor": "unknown",
-      "filtered": null
-    }
-  },
-  {
-    "id": "codeway-d1c8be35-9491-495f-bac7-a6fc045e7530",
-    "company": "Codeway",
-    "title": "Growth Manager (Google Ads Search)",
-    "locations": [
-      "Istanbul",
-      "remote"
-    ],
-    "url": "https://jobs.ashbyhq.com/codeway/d1c8be35-9491-495f-bac7-a6fc045e7530",
-    "apply_url": "https://jobs.ashbyhq.com/codeway/d1c8be35-9491-495f-bac7-a6fc045e7530/application",
-    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\nPOSITION\n\nAT CODEWAY, WE'RE REDEFINING THE PERFORMANCE MARKETING ROLE. HERE, YOU WON'T JUST ANALYZE DATA AND OPTIMIZE CAMPAIGNS; YOU'LL ALSO PARTICIPATE IN CREATIVE DISCUSSIONS, MANAGE GLOBAL NETWORK RELATIONSHIPS, AND CONTRIBUTE TO STRATEGIC DECISIONS THAT SHAPE CODEWAY’S FUTURE VISION.\n\nSO, THE IDEAL CANDIDATE IS AN EXCEPTIONAL ALL-ROUNDER: GOOD WITH PEOPLE, COMFORTABLE WITH DATA, A SELF-STARTER WHO’S NOT AFRAID OF FAILING, CAPABLE OF GENERATING CREATIVE AD IDEAS, AND DEEPLY CURIOUS ABOUT ALL ASPECTS OF GROWTH.\n\nWHAT YOU'LL DO\n\n - Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.\n\n - Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.\n\n - Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks.\n\n - Build external partnerships. Build meaningful relationships with external partners and agencies, and manage collaborations with ad network teams.\n\n - Leverage data and dashboards. Build and monitor BI dashboards for insights and ensure campaigns achieve target KPIs while scaling.\n\n - Collaborate with product. Work closely with the product team to understand user motivations and shape effective monetization strategies.\n\n - Drive growth initiatives. Take additional responsibilities to grow your product by thinking beyond performance marketing and applying creative growth-hacking approaches.\n\nWHAT YOU'LL BRING\n\n - 1+ years of performance marketing experience.\n\n - Hands-on experience in campaign management across Google Ads (Search, Display, YouTube), Meta, TikTok, LinkedIn, RTB, and similar platforms.\n\n - Good communication and presentation skills, with the ability to translate complex data into actionable insights.\n\n - Strong analytical and problem-solving skills.\n\n - Strong command of written and verbal English.\n\n - Experience with Google measurement tools (GA4, etc.) and mobile measurement partners (Adjust and/or Appsflyer) is a plus.\n\n - Knowledge of user attribution and conversion tracking across multiple channels is a plus.\n\n - Understanding of big data environments (preferably BigQuery) is a plus.\n\n - Experience with Google Tag Manager is a plus.\n\n \n\n\nWHAT WE OFFER\n\n· Great Place to Work. As our top team member, you'll be a part of a fast-growing startup and have the privilege to enjoy our accredited “BEST WORKPLACES” environment, ranked first among all workplaces.\n\n· A Competitive Compensation Package. Long story short, we take care of you.\n\n· A Meal Compensation. That is actually enough for a decent & nutritious lunch, we’re not following the industry standard.\n\n· Full Health Benefits. To keep you away from all the trouble, we provide unlimited private health insurance and cover the HPV vaccine.\n\n· Pet Adoption Support. We cover the primary healthcare expenses, parasite vaccinations, and microchip costs that may arise within the first year after employees adopt a pet.\n\n· Cool Tech Stack. Macbook, iPhone 15 Pro, magic mouse, magic keyboard; an adjustable desk with a 4K screen and any other gadget you may need in your job.\n\n· Sport Activities Support. We care about your physical wellbeing and support your gym membership.\n\n· Learning Never Ends! Training budget to help you grow in your role, gain new skills, and learn new things.\n\n· Flexible Schedule & Unlimited Vacations. This isn’t a “clock in, clock out” company. We care about your productivity, not tracking every minute you’re on site. It’s up to you to always be responsible with your work, no matter where you are or what schedule you’re keeping.\n\n· English Course Support. Be more global and perform best at your work.\n\n· Comprehensive Well-being Support. Through our partnership with Meditopia, we now offer free psychological counseling, along with additional services like dietitian, personal trainer, parenting consultant, physiotherapist, child & adolescent therapist, and face-to-face counseling for employees in Istanbul.\n\n· A Top-Notch Office. Located at the heart of Istanbul, right next to Levent Metro Station at Ferko Signature.\n\n· Codebrew. Yes, you’ve heard it right: We love coffee so much that we’ve built our own coffee shop inside our office, where we also provide healthy snacks at certain hours.\n\n· Free Breakfast. At Codebrew - every morning at 9:30 AM.\n\n· No Dress Code. Dress as you like.\n\n· Happy Hours Every Friday. Every. Single. Friday. When it’s 5 PM: Screens off, party on! (Check out Codeway on Instagram)\n\n· Dream Team. Average Codeway member is young, talented, and passionate - which makes our working environment extremely dynamic. Need proof? Take a look at our Instagram.\n\n· Gaming Area. Whenever you need to take a break from hard work and relax with your favorite games, our PS5 corner will be waiting for you.\n\n· Software Support. Subscription to any software you might need to perform at your best.\n\n· Public Transportation Support. Daily public transportation support is on us, covered by an additional monthly compensation.\n\n· Parent Support. Becoming a parent is a big moment, and Codeway celebrates it with you. We offer a one-time grant to support our new parents.\n\n· Massage Room. When you need a moment to recharge and unwind, our massage chair room will be ready to offer you a relaxing break.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Case Study: We might send you a task to solve.\n\n 3. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 4. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 5. Reference Check: We will contact your references to gain insights into your past experiences and work ethic.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.\n\n \n\nBu ilan sebebiyle yapacağınız başvurular aracılığıyla toplanacak kişisel verileriniz veri sorumlusu Codeway tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) ve ilgili mevzuat kapsamında iş başvuru süreçlerinin yürütülmesi amacıyla otomatik yollarla işlenecektir. Detaylı bilgiye  https://www.codeway.co/https://www.codeway.co adresindeki \"Aday Aydınlatma Metnimizin\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdf sayfasından ulaşabilirsiniz. Codeway, iş başvurusu yapan adayların kişisel verilerini, ilgili mevzuat çerçevesinde işlemektedir. \"Çalışan Adayı İçin Gizlilik Bildirimi\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdfbaşvuru sürecindeki veri işleme süreçlerini özetler.",
-    "posted": "2026-11-04T08:00:35.926+00:00",
-    "workplace": "Hybrid",
-    "salary_text": null,
-    "first_seen": "2026-11-04T12:21:08.323818+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Istanbul",
-      "city_priority": 6,
-      "remote": false,
-      "home": true,
-      "gross_target_eur": 66000,
-      "gross_min_eur": 56000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "Hybrid",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 3,
-      "strategic_count": 18,
-      "seniority": "mid-senior",
-      "years_required": 1,
-      "cv_match": 0.57,
-      "match_level": 3,
-      "matched": [
-        "growth",
-        "pipeline",
-        "performance marketing",
-        "kpi",
-        "dashboard",
-        "conversion"
-      ],
-      "gaps": [
-        "google ads"
-      ],
-      "salary": null,
-      "duties": [
-        "Own end-to-end marketing. Claim 360 ownership of a web product’s marketing and execute end-to-end user acquisition strategies.",
-        "Manage the creative pipeline. Develop and test creatives by generating ideas, proposing hypotheses, monitoring implementation, and providing feedback.",
-        "Run and optimize campaigns. Manage and optimize marketing campaigns across Google, Meta, TikTok, and other networks."
-      ],
-      "tags": [
-        {
-          "color": "green",
-          "label": "Hybrid"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "B2C / Consumer"
-        },
-        {
-          "color": "green",
-          "label": "Young & social audience"
-        },
-        {
-          "color": "green",
-          "label": "Work-life balance"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "high",
-      "company_sponsor": "unknown",
-      "filtered": null
-    }
-  },
-  {
-    "id": "codeway-c36c2429-90c7-48bd-8e69-da263b485bab",
-    "company": "Codeway",
-    "title": "Product Manager",
-    "locations": [
-      "Barcelona",
-      "remote"
-    ],
-    "url": "https://jobs.ashbyhq.com/codeway/c36c2429-90c7-48bd-8e69-da263b485bab",
-    "apply_url": "https://jobs.ashbyhq.com/codeway/c36c2429-90c7-48bd-8e69-da263b485bab/application",
-    "description": "ABOUT CODEWAY\n\nCodeway builds category-leading consumer AI apps on mobile and web, at global scale. \n\n600M+ downloads. 60+ apps. 400+ builders across Barcelona and İstanbul. Completely bootstrapped. No board. Profitable since year two. \n\nSmall teams move faster than big ones. But they need big resources to win at scale. Nobody starts from zero. The problem decides the solution, not us. \n\nWe turn category wins into six focused vertical companies: Wishlabs (AI Creativity), Wellture (Wellness), Learna (Language Learning), Sparked (Education), Cosmic Jam (Physical Products) and Catalyst Apps (Utilities & Productivity). Each has full ownership and the depth to go further than anyone else in its space. \n\nCodeway HQ powers them all. One platform. One team that finds and grows builders. One set of guardrails. Every idea born here starts with an unfair advantage: the platform, the people, and the profits of every product before it. That's the system.  \n\nTurns out you can do both. \n\nMove like an indie. Hit like a giant.\n\n\n\n\nABOUT THE ROLE\n\n\nMost consumer AI lives on a screen. At Cosmic Jam, it starts with a device. We’re building connected products people use every day, each paired with an AI app and a membership. You’ll own one of those apps end to end. What it does in the first minute. Why people come back every day. What makes it worth paying for. And how we know it’s genuinely helping. You’ll work closely with engineering, design and Codeway’s infrastructure teams. This role is for builders who obsess over the first minute. Who read model outputs as closely as dashboards. Who ship, measure and improve, fast. We’ll share exactly what we’re building once we talk.\n\n\n\nWHAT YOU'LL DO\n\n - Own the app end to end, from the first minute of use to a daily habit.\n\n - Define what the AI does for people, and how its quality is measured and improved.\n\n - Shape how the app and the device work together as one product.\n\n - Connect the product to the tools people already use.\n\n - Build the membership and the premium features that make it worth paying for.\n\n - Track the numbers that prove it works, from daily use to retention and conversion.\n\n - Work closely with engineering, design and AI teams to ship continuously.\n\n - Own privacy and user trust, together with legal.\n\n\n\n\nWHAT YOU'LL BRING\n\n - You’ve shipped or worked on a conversational or agentic consumer product built on language models, and improved it from real usage.\n\n - You’re hands-on with the model layer: you write prompts and evals, read logs and prototype with AI tools.\n\n - You know what turns a first try into a daily habit.\n\n - You’ve shipped and grown a consumer subscription app.\n\n - You write clearly in English and thrive in a small team with little process.\n\n\nNICE TO HAVE\n\n - Experience with voice notes, meeting notes or dictation products.\n\n - Experience with task, reminder or calendar products.\n\n - Experience with wearables or other devices paired with an app.\n\n - Experience building integrations or connectors for AI assistants.\n\n \n\n\nWHAT WE OFFER\n\n - Competitive Compensation. Because great work deserves great pay.\n\n - Full Private Health Insurance. Unlimited coverage.\n\n - Free Breakfast & Lunch. Every day at Codebrew, our in-office coffee shop, with barista coffee and healthy snacks all day long.\n\n - Meal & Transport Support. Monthly compensation that actually covers a proper lunch and your daily commute.\n\n - A Top-Notch Office. In the iconic Edifici Estel, right in the heart of Barcelona.\n\n - Flexible Schedule. We care about your impact, not about tracking your minutes.\n\n - Top Tech Setup. From a high-end laptop to the software and gadgets that help you thrive.\n\n - Wellbeing & Growth. Gym membership, English & Spanish course support, and a game corner for well-earned breaks.\n\n - Pet Adoption Support. We cover your new pet’s essential vet costs in the first year.\n\n - No Dress Code, Great People. A dynamic, talented, passionate team. Come as you are.\n\n\n\nTHE RECRUITING PROCESS\n\nWe are committed to keeping our recruitment process short and transparent. Here’s how it looks like:\n\n 1. Application: Send us your CV or LinkedIn profile. You can also just write a few words about yourself.\n\n 2. Talent & Culture Interview: Let’s talk about your experience & expectations and see what we can achieve together.\n\n 3. Technical Interview: You will meet with your future team lead to go over the case and your technical capabilities in detail.\n\n 4. Case Study: We might send you a task to solve.\n\n 5. Final Interview: A final interview with one of our senior leaders.\n\n 6. Welcome Aboard! You are now a part of the team.\n\n\nYour personal data that will be collected through your applications made due to this advertisement will be processed automatically by the data controller Codeway in accordance with the Personal Data Protection Law No. 6698 (\"KVKK\") and relevant legislation for the purpose of conducting job application processes. You can access detailed information on this matter from the \"Candidate Information Notice\" https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/670ffeebc0ba7d9b8a2f2636_Codeway-KVK%2002_%20C%CC%A7al%C4%B1s%CC%A7an%20Aday%C4%B1%20Ayd%C4%B1nlatma%20Metni.pdfpage at https://www.codeway.co. Codeway processes the personal data of job applicants in accordance with relevant legislation. \"Privacy Notice for Employee Candidate https://cdn.prod.website-files.com/6003416b0aa4a84bf3bfbd91/6462181a600af0cbd071c36e_Codeway_Candidate%20Information%20Notice.pdf\" summarizes the data processing procedures during the application process.",
-    "posted": "2026-11-19T08:56:33.844+00:00",
-    "workplace": "Hybrid",
-    "salary_text": null,
-    "first_seen": "2026-11-19T13:36:44.856090+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Barcelona",
-      "city_priority": 6,
-      "remote": false,
-      "home": false,
-      "gross_target_eur": 44000,
-      "gross_min_eur": 37000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "Hybrid",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 2,
-      "strategic_count": 9,
-      "seniority": "mid-senior",
-      "years_required": null,
-      "cv_match": 0.38,
-      "match_level": 2,
-      "matched": [
-        "growth",
-        "retention",
-        "dashboard",
-        "conversion",
-        "category",
-        "ai"
-      ],
-      "gaps": [],
-      "salary": null,
-      "duties": [
-        "Own the app end to end, from the first minute of use to a daily habit.",
-        "Define what the AI does for people, and how its quality is measured and improved.",
-        "Shape how the app and the device work together as one product."
-      ],
-      "tags": [
-        {
-          "color": "yellow",
-          "label": "Sponsorship unclear"
-        },
-        {
-          "color": "green",
-          "label": "Hybrid"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "B2C / Consumer"
-        },
-        {
-          "color": "green",
-          "label": "Work-life balance"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        }
-      ],
-      "company_tier": "scaleup",
-      "company_pay": "high",
-      "company_sponsor": "unknown",
-      "filtered": null
-    }
-  },
-  {
     "id": "peak-games-c7f95280-5ae9-44fd-9d18-73d885e4c8fe",
     "company": "Peak Games",
     "title": "Marketing Specialist",
@@ -14351,153 +14351,6 @@
     }
   },
   {
-    "id": "mastercard-r-289113",
-    "company": "Mastercard",
-    "title": "Manager, Product Commercialization",
-    "locations": [
-      "London, England (Angel Lane)",
-      "Dublin, Ireland"
-    ],
-    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Manager--Product-Commercialization_R-289113",
-    "apply_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Manager--Product-Commercialization_R-289113",
-    "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle and Summary\n\nManager, Product Commercialization\n\nOverview\n\nThe Services team is a key differentiator for Mastercard, providing cutting-edge products and services that help our customers. Focused on thinking big and scaling quickly around the globe, this agile team is responsible for end-to-end solutions for a diverse global customer base including issuers, acquirers, and merchants. Centered on data-driven technologies and innovation, these services include payments-focused consulting, loyalty and marketing programs, business Test & Learn experimentation, and data-driven information and risk management services.\n\nTest & Learn\n\nAs a member of the Business Experimentation & Optimization Product Management team you’ll work on Test & Learn, an industry-leading experimentation platform which brings sophisticated analytic techniques to businesses and users around the world. Test & Learn development today spans front-end, analytic, and technical investments; we are rapidly building new products, improving existing products, and expanding the ways we deliver Test & Learn to our clients. \n\nPosition Responsibilities\n\n• Lead commercial transformation in support of broader product strategy - deeply understand our business and growth drivers. Partner with leadership to shape commercial strategy including GTM narratives and pricing strategy. Drive business outcomes in the form of new account acquisition and ARR growth.\n\n• Shape product positioning and market narratives – partner with marketing and sales to reposition the product value proposition. Define commercial acquisition and upsell funnel and key enablement strategies at each step. Be the expert on competitive dynamics and key market differentiators. Translate product roadmap into marketable, sellable assets. \n\n• Partner with cross-functional teams on GTM execution – Work alongside growth, marketing, sales, customer success and delivery teams to translate product and commercial strategy into commercial wins. Shape go to market narratives, navigate legal and contracting requirements, support enablement.\n\nAll About You\n\n• Prior Product strategy experience – Experience in product or similar roles. Ability to translate market signals, customer feedback, and leadership input into strategy. Experience working alongside engineering teams. Comfort effectively navigating complex and ambiguous problem spaces.\n\n• Commercial orientation – strong commercial acumen. Experience with market research and competitive landscape analysis. Familiarity with B2B sales environment, prior experience in go-to-market roles a plus.\n\n• Interpersonal skills - Bias for action, empathetic listener, adept in building strong trust-based relationships, coachable, and effective communicator up/down/across the organization.\n\nCorporate Security Responsibility\n\nAll activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must:\n\n• Abide by Mastercard’s security policies and practices;\n\n• Ensure the confidentiality and integrity of the information being accessed;\n\n• Report any suspected information security violation or breach, and\n\n• Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
-    "posted": "2026-11-27",
-    "workplace": null,
-    "salary_text": null,
-    "first_seen": "2026-11-27T21:29:05.303860+00:00",
-    "is_new": false,
-    "f": {
-      "city": "London",
-      "city_priority": 2,
-      "remote": false,
-      "home": false,
-      "gross_target_eur": 83500,
-      "gross_min_eur": 71000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "?",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 1,
-      "strategic_count": 22,
-      "seniority": "mid-senior",
-      "years_required": null,
-      "cv_match": 0.85,
-      "match_level": 5,
-      "matched": [
-        "gtm",
-        "growth",
-        "go-to-market",
-        "upsell",
-        "pricing",
-        "funnel"
-      ],
-      "gaps": [],
-      "salary": null,
-      "duties": [
-        "Commercial orientation – strong commercial acumen. Experience with market research and competitive landscape analysis. Familiarity with B2B sales environment, prior experience in go-to-market roles a plus.",
-        "Interpersonal skills - Bias for action, empathetic listener, adept in building strong trust-based relationships, coachable, and effective communicator up/down/across the organization.",
-        "Abide by Mastercard’s security policies and practices;"
-      ],
-      "tags": [
-        {
-          "color": "yellow",
-          "label": "Sponsorship unclear"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "Growth / Experiments"
-        }
-      ],
-      "company_tier": "top",
-      "company_pay": "high",
-      "company_sponsor": "known",
-      "filtered": null
-    }
-  },
-  {
-    "id": "mastercard-r-291515",
-    "company": "Mastercard",
-    "title": "Senior Specialist, Product Insights",
-    "locations": [
-      "Lisbon, Portugal"
-    ],
-    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Senior-Specialist--Product-Commercialization_R-291515",
-    "apply_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Senior-Specialist--Product-Commercialization_R-291515",
-    "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle and Summary\n\nSenior Specialist, Product Insights\n\nOverview\nThe payments ecosystem is rapidly evolving, driven by the growth of Payment Facilitators (PFs), Payment Service Providers (PSPs), Independent Software Vendors (ISVs), Gateways, and other digital commerce enablers. These partners are reshaping how merchants accept payments and play a critical role in expanding acceptance and driving transaction growth.\nThe Channel Partnerships team develops innovative, data-driven products and AI-enabled capabilities that help ecosystem partners optimize performance, unlock growth opportunities, and deliver measurable business outcomes. This team sits at the intersection of product management, analytics, and commercialization to drive value for partners and Mastercard. \n\nRole\n\nThe Channel Partnerships team is seeking a Senior Specialist, Product Insights to support the development, commercialization, and growth of innovative products and capabilities across Mastercard's ecosystem partner landscape. This role sits at the intersection of Product, Analytics, Data Science, Technology, Commercialization, and Customer Success teams, helping translate data into actionable insights that inform product decisions, business growth, and ecosystem expansion.\nThe successful candidate will support the product lifecycle by conducting analysis, tracking KPI frameworks and product performance metrics, identifying market opportunities, and helping shape recommendations that enhance Mastercard's value proposition. The role will work closely with product managers and stakeholders to support initiatives across Payment Facilitators (PayFacs), Independent Software Vendors (ISVs), Acquirers, and other ecosystem partners, while contributing to product commercialization, go-to-market activities, partner adoption strategies, and regional ecosystem growth initiatives.\n\nPrimary Responsibilities\n\n• Support the development, commercialization, and growth of products and capabilities for PayFacs, ISVs, Acquirers, and other ecosystem partners. \n• Analyze market, customer, and performance data to identify opportunities, trends, and actionable recommendations. \n• Track KPIs, performance metrics, business targets, and ecosystem growth indicators to measure product adoption, partner value, and overall business impact. \n• Support product managers in evaluating opportunities, defining requirements, and advancing strategic initiatives. \n• Partner with Product, Technology, Analytics, and Data Science teams to deliver data-driven and AI-enabled capabilities. \n• Contribute to go-to-market activities, commercialization efforts, and partner adoption strategies. \n• Prepare insights, dashboards, and presentations to support decision-making and regional ecosystem growth.\n\nAll About You\n\n• Experience in Product Management, Product Strategy, Analytics, Data Products, Financial Services, Payments, FinTech, Consulting, or related disciplines. \n• Strong ability to translate complex data into actionable business insights and strategic recommendations. \n• Excellent communication, presentation, and stakeholder management skills. \n• Ability to navigate ambiguity and manage multiple initiatives in a fast-paced environment. \n• Proficiency in SQL, Power BI, Tableau, Excel, or similar analytics and visualization tools. \nDesired Capabilities\n• Familiarity with AI tools, machine learning, data science, or intelligent product capabilities. \n• Ability to influence and collaborate effectively across cross-functional and geographically dispersed teams. \n• Knowledge of the payments ecosystem, including PFs, PSPs, ISVs, Gateways, Acquirers, Merchants, and Digital Commerce solutions.\n\nCorporate Security Responsibility\n\nAll activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must:\n\n• Abide by Mastercard’s security policies and practices;\n\n• Ensure the confidentiality and integrity of the information being accessed;\n\n• Report any suspected information security violation or breach, and\n\n• Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
-    "posted": "2026-10-13",
-    "workplace": null,
-    "salary_text": null,
-    "first_seen": "2026-11-26T21:45:12.561644+00:00",
-    "is_new": false,
-    "f": {
-      "city": "Lisbon",
-      "city_priority": 7,
-      "remote": false,
-      "home": false,
-      "gross_target_eur": 43000,
-      "gross_min_eur": 37000,
-      "sponsorship": "unknown",
-      "sponsorship_evidence": null,
-      "languages_required": [],
-      "workplace": "?",
-      "office_days": null,
-      "role_type": "strategic",
-      "op_count": 0,
-      "strategic_count": 22,
-      "seniority": "mid-senior",
-      "years_required": null,
-      "cv_match": 0.7,
-      "match_level": 4,
-      "matched": [
-        "growth",
-        "go-to-market",
-        "stakeholder",
-        "lifecycle",
-        "kpi",
-        "expansion"
-      ],
-      "gaps": [
-        "sql",
-        "tableau",
-        "power bi"
-      ],
-      "salary": null,
-      "duties": [
-        "Support the development, commercialization, and growth of products and capabilities for PayFacs, ISVs, Acquirers, and other ecosystem partners.",
-        "Analyze market, customer, and performance data to identify opportunities, trends, and actionable recommendations.",
-        "Track KPIs, performance metrics, business targets, and ecosystem growth indicators to measure product adoption, partner value, and overall business impact."
-      ],
-      "tags": [
-        {
-          "color": "yellow",
-          "label": "Sponsorship unclear"
-        },
-        {
-          "color": "green",
-          "label": "Strategic role"
-        },
-        {
-          "color": "green",
-          "label": "AI-focused"
-        },
-        {
-          "color": "red",
-          "label": "Fast pace / long hours"
-        }
-      ],
-      "company_tier": "top",
-      "company_pay": "high",
-      "company_sponsor": "known",
-      "filtered": null
-    }
-  },
-  {
     "id": "paypal-r0139046",
     "company": "PayPal",
     "title": "Manager, UK Affiliate Marketing",
@@ -14750,6 +14603,153 @@
         {
           "color": "green",
           "label": "Work-life balance"
+        }
+      ],
+      "company_tier": "top",
+      "company_pay": "high",
+      "company_sponsor": "known",
+      "filtered": null
+    }
+  },
+  {
+    "id": "mastercard-r-289113",
+    "company": "Mastercard",
+    "title": "Manager, Product Commercialization",
+    "locations": [
+      "London, England (Angel Lane)",
+      "Dublin, Ireland"
+    ],
+    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Manager--Product-Commercialization_R-289113",
+    "apply_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/London-England-Angel-Lane/Manager--Product-Commercialization_R-289113",
+    "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle and Summary\n\nManager, Product Commercialization\n\nOverview\n\nThe Services team is a key differentiator for Mastercard, providing cutting-edge products and services that help our customers. Focused on thinking big and scaling quickly around the globe, this agile team is responsible for end-to-end solutions for a diverse global customer base including issuers, acquirers, and merchants. Centered on data-driven technologies and innovation, these services include payments-focused consulting, loyalty and marketing programs, business Test & Learn experimentation, and data-driven information and risk management services.\n\nTest & Learn\n\nAs a member of the Business Experimentation & Optimization Product Management team you’ll work on Test & Learn, an industry-leading experimentation platform which brings sophisticated analytic techniques to businesses and users around the world. Test & Learn development today spans front-end, analytic, and technical investments; we are rapidly building new products, improving existing products, and expanding the ways we deliver Test & Learn to our clients. \n\nPosition Responsibilities\n\n• Lead commercial transformation in support of broader product strategy - deeply understand our business and growth drivers. Partner with leadership to shape commercial strategy including GTM narratives and pricing strategy. Drive business outcomes in the form of new account acquisition and ARR growth.\n\n• Shape product positioning and market narratives – partner with marketing and sales to reposition the product value proposition. Define commercial acquisition and upsell funnel and key enablement strategies at each step. Be the expert on competitive dynamics and key market differentiators. Translate product roadmap into marketable, sellable assets. \n\n• Partner with cross-functional teams on GTM execution – Work alongside growth, marketing, sales, customer success and delivery teams to translate product and commercial strategy into commercial wins. Shape go to market narratives, navigate legal and contracting requirements, support enablement.\n\nAll About You\n\n• Prior Product strategy experience – Experience in product or similar roles. Ability to translate market signals, customer feedback, and leadership input into strategy. Experience working alongside engineering teams. Comfort effectively navigating complex and ambiguous problem spaces.\n\n• Commercial orientation – strong commercial acumen. Experience with market research and competitive landscape analysis. Familiarity with B2B sales environment, prior experience in go-to-market roles a plus.\n\n• Interpersonal skills - Bias for action, empathetic listener, adept in building strong trust-based relationships, coachable, and effective communicator up/down/across the organization.\n\nCorporate Security Responsibility\n\nAll activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must:\n\n• Abide by Mastercard’s security policies and practices;\n\n• Ensure the confidentiality and integrity of the information being accessed;\n\n• Report any suspected information security violation or breach, and\n\n• Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
+    "posted": "2026-11-27",
+    "workplace": null,
+    "salary_text": null,
+    "first_seen": "2026-11-27T21:29:05.303860+00:00",
+    "is_new": false,
+    "f": {
+      "city": "London",
+      "city_priority": 2,
+      "remote": false,
+      "home": false,
+      "gross_target_eur": 83500,
+      "gross_min_eur": 71000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "?",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 1,
+      "strategic_count": 22,
+      "seniority": "mid-senior",
+      "years_required": null,
+      "cv_match": 0.85,
+      "match_level": 5,
+      "matched": [
+        "gtm",
+        "growth",
+        "go-to-market",
+        "upsell",
+        "pricing",
+        "funnel"
+      ],
+      "gaps": [],
+      "salary": null,
+      "duties": [
+        "Commercial orientation – strong commercial acumen. Experience with market research and competitive landscape analysis. Familiarity with B2B sales environment, prior experience in go-to-market roles a plus.",
+        "Interpersonal skills - Bias for action, empathetic listener, adept in building strong trust-based relationships, coachable, and effective communicator up/down/across the organization.",
+        "Abide by Mastercard’s security policies and practices;"
+      ],
+      "tags": [
+        {
+          "color": "yellow",
+          "label": "Sponsorship unclear"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "Growth / Experiments"
+        }
+      ],
+      "company_tier": "top",
+      "company_pay": "high",
+      "company_sponsor": "known",
+      "filtered": null
+    }
+  },
+  {
+    "id": "mastercard-r-291515",
+    "company": "Mastercard",
+    "title": "Senior Specialist, Product Insights",
+    "locations": [
+      "Lisbon, Portugal"
+    ],
+    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Senior-Specialist--Product-Commercialization_R-291515",
+    "apply_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Lisbon-Portugal/Senior-Specialist--Product-Commercialization_R-291515",
+    "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle and Summary\n\nSenior Specialist, Product Insights\n\nOverview\nThe payments ecosystem is rapidly evolving, driven by the growth of Payment Facilitators (PFs), Payment Service Providers (PSPs), Independent Software Vendors (ISVs), Gateways, and other digital commerce enablers. These partners are reshaping how merchants accept payments and play a critical role in expanding acceptance and driving transaction growth.\nThe Channel Partnerships team develops innovative, data-driven products and AI-enabled capabilities that help ecosystem partners optimize performance, unlock growth opportunities, and deliver measurable business outcomes. This team sits at the intersection of product management, analytics, and commercialization to drive value for partners and Mastercard. \n\nRole\n\nThe Channel Partnerships team is seeking a Senior Specialist, Product Insights to support the development, commercialization, and growth of innovative products and capabilities across Mastercard's ecosystem partner landscape. This role sits at the intersection of Product, Analytics, Data Science, Technology, Commercialization, and Customer Success teams, helping translate data into actionable insights that inform product decisions, business growth, and ecosystem expansion.\nThe successful candidate will support the product lifecycle by conducting analysis, tracking KPI frameworks and product performance metrics, identifying market opportunities, and helping shape recommendations that enhance Mastercard's value proposition. The role will work closely with product managers and stakeholders to support initiatives across Payment Facilitators (PayFacs), Independent Software Vendors (ISVs), Acquirers, and other ecosystem partners, while contributing to product commercialization, go-to-market activities, partner adoption strategies, and regional ecosystem growth initiatives.\n\nPrimary Responsibilities\n\n• Support the development, commercialization, and growth of products and capabilities for PayFacs, ISVs, Acquirers, and other ecosystem partners. \n• Analyze market, customer, and performance data to identify opportunities, trends, and actionable recommendations. \n• Track KPIs, performance metrics, business targets, and ecosystem growth indicators to measure product adoption, partner value, and overall business impact. \n• Support product managers in evaluating opportunities, defining requirements, and advancing strategic initiatives. \n• Partner with Product, Technology, Analytics, and Data Science teams to deliver data-driven and AI-enabled capabilities. \n• Contribute to go-to-market activities, commercialization efforts, and partner adoption strategies. \n• Prepare insights, dashboards, and presentations to support decision-making and regional ecosystem growth.\n\nAll About You\n\n• Experience in Product Management, Product Strategy, Analytics, Data Products, Financial Services, Payments, FinTech, Consulting, or related disciplines. \n• Strong ability to translate complex data into actionable business insights and strategic recommendations. \n• Excellent communication, presentation, and stakeholder management skills. \n• Ability to navigate ambiguity and manage multiple initiatives in a fast-paced environment. \n• Proficiency in SQL, Power BI, Tableau, Excel, or similar analytics and visualization tools. \nDesired Capabilities\n• Familiarity with AI tools, machine learning, data science, or intelligent product capabilities. \n• Ability to influence and collaborate effectively across cross-functional and geographically dispersed teams. \n• Knowledge of the payments ecosystem, including PFs, PSPs, ISVs, Gateways, Acquirers, Merchants, and Digital Commerce solutions.\n\nCorporate Security Responsibility\n\nAll activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must:\n\n• Abide by Mastercard’s security policies and practices;\n\n• Ensure the confidentiality and integrity of the information being accessed;\n\n• Report any suspected information security violation or breach, and\n\n• Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
+    "posted": "2026-10-13",
+    "workplace": null,
+    "salary_text": null,
+    "first_seen": "2026-11-26T21:45:12.561644+00:00",
+    "is_new": false,
+    "f": {
+      "city": "Lisbon",
+      "city_priority": 7,
+      "remote": false,
+      "home": false,
+      "gross_target_eur": 43000,
+      "gross_min_eur": 37000,
+      "sponsorship": "unknown",
+      "sponsorship_evidence": null,
+      "languages_required": [],
+      "workplace": "?",
+      "office_days": null,
+      "role_type": "strategic",
+      "op_count": 0,
+      "strategic_count": 22,
+      "seniority": "mid-senior",
+      "years_required": null,
+      "cv_match": 0.7,
+      "match_level": 4,
+      "matched": [
+        "growth",
+        "go-to-market",
+        "stakeholder",
+        "lifecycle",
+        "kpi",
+        "expansion"
+      ],
+      "gaps": [
+        "sql",
+        "tableau",
+        "power bi"
+      ],
+      "salary": null,
+      "duties": [
+        "Support the development, commercialization, and growth of products and capabilities for PayFacs, ISVs, Acquirers, and other ecosystem partners.",
+        "Analyze market, customer, and performance data to identify opportunities, trends, and actionable recommendations.",
+        "Track KPIs, performance metrics, business targets, and ecosystem growth indicators to measure product adoption, partner value, and overall business impact."
+      ],
+      "tags": [
+        {
+          "color": "yellow",
+          "label": "Sponsorship unclear"
+        },
+        {
+          "color": "green",
+          "label": "Strategic role"
+        },
+        {
+          "color": "green",
+          "label": "AI-focused"
+        },
+        {
+          "color": "red",
+          "label": "Fast pace / long hours"
         }
       ],
       "company_tier": "top",
