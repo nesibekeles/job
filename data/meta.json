@@ -1,5 +1,5 @@
 {
-  "last_fetch": "2026-12-10T19:56:17.841907+00:00",
+  "last_fetch": "2026-12-11T05:59:26.467651+00:00",
   "errors": {
     "Adobe": "HTTP Error 429: Too Many Requests",
     "P&G": "HTTP Error 429: Too Many Requests",
@@ -10,5 +10,5 @@
     "Doctolib": "HTTP Error 404: Not Found",
     "GetYourGuide": "HTTP Error 404: Not Found"
   },
-  "count": 188
+  "count": 189
 }
