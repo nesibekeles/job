@@ -1,14 +1,14 @@
 {
-  "last_fetch": "2026-12-18T10:40:50.810609+00:00",
+  "last_fetch": "2026-12-18T17:46:18.825589+00:00",
   "errors": {
     "Adobe": "HTTP Error 429: Too Many Requests",
     "P&G": "HTTP Error 429: Too Many Requests",
+    "Nike": "HTTP Error 429: Too Many Requests",
     "PayPal": "HTTP Error 429: Too Many Requests",
     "Mastercard": "HTTP Error 429: Too Many Requests",
-    "Nike": "HTTP Error 429: Too Many Requests",
     "Philips": "HTTP Error 429: Too Many Requests",
     "Doctolib": "HTTP Error 404: Not Found",
     "GetYourGuide": "HTTP Error 404: Not Found"
   },
-  "count": 200
+  "count": 195
 }
